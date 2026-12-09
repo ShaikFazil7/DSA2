@@ -1,0 +1,23 @@
+package W3D3T4;
+
+public class ZeroEnd {
+    public static void main(String[] args) {
+        int arr[] ={0, 15, 0, 25, 40, 0, 10};
+        int count=0;
+        for(int i=0; i<arr.length; i++)
+        {
+            if(arr[i]!=0)
+            {
+                arr[count++] = arr[i];
+            }
+        }
+        while(count<arr.length)
+        {
+            arr[count++]=0;
+        }
+        for(int i=0; i<arr.length; i++)
+        {
+            System.out.println("" + arr[i]);
+        }
+    }
+}
