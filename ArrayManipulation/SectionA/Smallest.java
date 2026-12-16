@@ -4,7 +4,6 @@ public class Smallest {
     public static void main(String[] args) {
         int arr[] = {3, 4, -1, 1};
         int n= arr.length;
-        int missing = 0 ;
         for (int i = 1; i < n+1; i++) {
             boolean found = false;
             
